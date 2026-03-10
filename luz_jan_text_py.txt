@@ -1,0 +1,74 @@
+Grupo A4 /  A4 - Verde / Comercial / Comercial TRIFÁSICO
+MIRIAM MINAS RIO AUTOMOV E MAQ
+S/A6.812.059-78
+AV BRASIL 7600
+RAMOS -  RIO DE JANEIRO, RJ                         
+CEP 21030-001
+CNPJ 33.050.816/0001-89
+DEZ/2025 09/01/2026 R$22.423,8630/11/2025 31/12/2025 31 31/01/2026
+NOTA FISCAL Nº 0330920 - SÉRIE 02 / DATA DE
+EMISSÃO: 01/01/2026
+Consulte pela Chave de Acesso em:
+https://dfe-portal.svrs.rs.gov.br/NF3E/Consulta
+Chave de acesso:
+33260160444437000146660020003309201011192575
+Protocolo de autorização: 3332600000000913 - 01/01/2026 às 22:51:30
+Por determinação da Agência Nacional de Energia Elétrica - ANEEL (REN nº 1.095/2024), o número de identificação da sua unidade consumidora será alterado. Essa mudança segue
+diretriz regulatória e não afeta o fornecimento ou a medição do  consumo.
+Itens de fatura Unid. Quant.Preço unit (R$)
+Com tributosValor (R$)PIS /
+COFINS (R$)Base Calc.
+ ICMS (R$)Alíquota
+ICMS (%)ICMS
+(R$)Tarifa
+Unit. (R$)
+Componente Fio kW HFP kW 404 38,95703477 15.738,64 629,17 15738,64 24,000 3777,27 28,05000
+Componente Encargo kWh HFP kWh 35.170 0,23031177 8.100,07 323,81 8100,07 24,000 1944,02 0,16583
+Componente Encargo kWh HP kWh 2.841 1,56542004 4.447,35 177,79 4447,35 24,000 1067,36 1,12714
+Energia Reativa kWh HFP/Único kWh 8 0,43090230 3,44 0,13 3,44 24,000 0,83 0,31026
+Ajuste de Desconto C. Fio HFP 2,66 0,11 2,66 24,000 0,64
+Desconto Comp. Fio HFP -7.845,45 -313,63 -7845,45 24,000 -1882,91
+Desconto Comp. Encargo HP -1.890,76 -75,59 -1890,76 24,000 -453,78
+Ajuste de Desconto C. Enc HP 0,57 0,02 0,57 24,000 0,14
+PIS/COFINS da subvenção/descon 389,11 389,11
+Contrib Ilum Pública Municipal 1.142,32
+ICMS da subvenção/desconto 2.335,91 9732,98 2335,91
+TOTAL 1.130,92 28.289,50 6.789,48TributoBase de Calc.
+(R$)Alíquota
+(%) Valor (R$)
+PIS/PASEP 21.500,45 0,94% 202,10
+COFINS 21.500,45 4,32% 928,82
+Componente Fio 404,00
+Medidor GrandezasPostos
+horáriosLeitura
+AnteriorLeitura
+AtualConst
+MedidorConsumo
+kWh
+9281714 Comp. Encargo-Kwh Ponta 551.807 585.637 0,0840 2.841
+9281714 Comp. Encargo-Kwh Fora Ponta 323.128 327.315 8,3998 35.170
+9281714 Componente Fio-Kw Único 43.842 44.334 0,3354 165
+9281714 Energia Reativa-Kwh Ponta 122 122 1,0000 0
+9281714 Energia Reativa-Kwh Fora Ponta 121 122 8,0000 8
+9281714 Demanda Reativa -Kw Único 158.592 160.420 0,0837 153Percentual de Desconto aplicado de 49,8483902% conforme Rel. de  Contabilização da CCEE,
+referente a 10/2025
+Consumo Fora Ponta NOV/25 27.426 OUT/25 30.517 SET/25 28.694 AGO/25 26.224 JUL/25 24.670 JUN/25 26.510 MAI/25 29.803 ABR/25 32.793 MAR/25 39.597 FEV/25 46.552 JAN/25 40.647 DEZ/24 34.977 NOV/24 31.768
+Consumo Ponta NOV/25 2.032 OUT/25 2.521 SET/25 2.282 AGO/25 1.953 JUL/25 2.075 JUN/25 2.128 MAI/25 2.234 ABR/25 2.304 MAR/25 2.657 FEV/25 3.129 JAN/25 3.425 DEZ/24 2.459 NOV/24 2.242
+Demanda Fora Ponta NOV/25 404 OUT/25 404 SET/25 404 AGO/25 404 JUL/25 404 JUN/25 404 MAI/25 404 ABR/25 404 MAR/25 404 FEV/25 404 JAN/25 404 DEZ/24 404 NOV/24 404
+Demanda Ponta NOV/25 0 OUT/25 0 SET/25 0 AGO/25 0 JUL/25 0 JUN/25 0 MAI/25 0 ABR/25 0 MAR/25 0 FEV/25 0 JAN/25 0 DEZ/24 0 NOV/24 0
+Consumo Reativo Fora Ponta NOV/25 8 OUT/25 33 SET/25 8 AGO/25 84 JUL/25 42 JUN/25 75 MAI/25 33 ABR/25 75 MAR/25 33 FEV/25 33 JAN/25 50 DEZ/24 16 NOV/24 25
+Consumo Reativo Ponta NOV/25 0 OUT/25 0 SET/25 0 AGO/25 1 JUL/25 0 JUN/25 0 MAI/25 0 ABR/25 0 MAR/25 0 FEV/25 0 JAN/25 1 DEZ/24 1 NOV/24 0
+Demanda Reativa Fora Ponta NOV/25 0 OUT/25 0 SET/25 0 AGO/25 0 JUL/25 0 JUN/25 0 MAI/25 0 ABR/25 0 MAR/25 0 FEV/25 0 JAN/25 0 DEZ/24 0 NOV/24 0
+Demanda Reativa Ponta NOV/25 0 OUT/25 0 SET/25 0 AGO/25 0 JUL/25 0 JUN/25 0 MAI/25 0 ABR/25 0 MAR/25 0 FEV/25 0 JAN/25 0 DEZ/24 0 NOV/24 0
+*****21.281,54 0,00 09/01/2026 22.423,86
+BANCO ITAÚ S.A. 341-7 34191.0920625258.62293280573.340009113210002242386
+PAGÁVEL PREFERENCIALMENTE NO BANCO ITAÚ S.A. 09/01/2026
+2938 / 05733-4
+02/01/2026 02/01/2026 109/0002025258
+10922.423,86
+Receber mesmo após a data de vencimento da fatura correspondente.
+Pagamento com cheque, somente da mesma titularidade do sacado.
+Anotar no verso do cheque 0020252586
+MIRIAM MINAS RIO AUTOMOV E MAQ S/A
+AV BRASIL 7600
+33050816000189 22.423,86
