@@ -587,7 +587,7 @@ function buildHTML() {
                     </div>
                     <div class="form-group">
                         <label for="pdf-kwh">Consumo (kWh)</label>
-                        <input type="number" id="pdf-kwh">
+                        <input type="number" id="pdf-kwh" step="0.001" step="0.001">
                     </div>
                     <div class="form-group">
                         <label for="pdf-dias">Dias</label>
@@ -595,7 +595,7 @@ function buildHTML() {
                     </div>
                     <div class="form-group">
                         <label for="pdf-rskwh">R$/kWh</label>
-                        <input type="number" id="pdf-rskwh" step="0.0001">
+                        <input type="number" id="pdf-rskwh" step="0.001">
                     </div>
                 </div>
                 <div class="pdf-extracted-text" id="pdfExtractedPreview">
@@ -964,7 +964,9 @@ function getYearsFromDates(records) {
 function populateYearSelect(selectId, years, defaultYear) {
     const sel = document.getElementById(selectId);
     if (!sel) return;
-    sel.innerHTML = years.map(y => `<option value="${y}" ${y === defaultYear ? 'selected' : ''}>${y}</option>`).join('');
+    const currentValue = sel.value ? parseInt(sel.value) : null;
+    const effectiveDefault = (currentValue && years.includes(currentValue)) ? currentValue : defaultYear;
+    sel.innerHTML = years.map(y => `<option value="${y}" ${y === effectiveDefault ? 'selected' : ''}>${y}</option>`).join('');
 }
 function destroyChart(id) {
     if (charts[id]) { charts[id].destroy(); delete charts[id]; }
